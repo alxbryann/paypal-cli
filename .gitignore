@@ -1,0 +1,18 @@
+node_modules/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local PayPal credentials (if ever created inside the repo)
+.paypal-cli-config.json
+
+# Editor / agent local state
+.claude/settings.local.json
+.omc/
+
+# Build / cache
+dist/
+*.tsbuildinfo
+coverage/

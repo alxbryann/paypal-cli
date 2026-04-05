@@ -1,0 +1,62 @@
+{
+  "name": "paypal-cli",
+  "version": "0.1.0",
+  "description": "Manage PayPal merchant APIs from the terminal, REST API, or MCP server",
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_GITHUB_USER/paypal-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USER/paypal-cli/issues"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USER/paypal-cli#readme",
+  "keywords": [
+    "paypal",
+    "cli",
+    "merchant",
+    "mcp",
+    "hono",
+    "bun"
+  ],
+  "bin": {
+    "paypal-cli": "index.ts"
+  },
+  "module": "index.ts",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "mcp.ts",
+    "server.ts",
+    "src/**/*.ts",
+    "README.md",
+    "LICENSE",
+    ".mcp.json"
+  ],
+  "scripts": {
+    "configure": "bun run src/commands/configure.ts",
+    "logout": "bun run src/commands/logout.ts",
+    "transactions": "bun run src/commands/transactions.ts",
+    "order": "bun run src/commands/order.ts",
+    "whoami": "bun run src/commands/whoami.ts",
+    "health": "bun run src/commands/health.ts",
+    "server": "bun run server.ts",
+    "mcp": "bun run mcp.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.6",
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "hono": "^4.12.9",
+    "ora": "^9.3.0",
+    "zod": "^4.3.6"
+  }
+}
